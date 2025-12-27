@@ -1,0 +1,11 @@
+streamlit
+pandas
+plotly
+requests
+eurostat
+openpyxl
+scipy
+kaleido==0.2.1
+playwright
+markdown
+python-docx
